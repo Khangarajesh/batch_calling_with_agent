@@ -1,0 +1,6 @@
+# Example snippet from livekit.yaml
+sip:
+  enabled: true
+  # You need to point this to a valid SIP provider/trunk
+  gateway_url: "sip:837ayo62jkw.sip.livekit.cloud" 
+  # Include any necessary credentials or headers if required by your provider
